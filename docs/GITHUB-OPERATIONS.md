@@ -41,6 +41,9 @@ gh repo edit HQUGH16FHJ/BNATAN7 \
 - 版本发布：`https://github.com/HQUGH16FHJ/BNATAN7/releases`
 - 安全政策：`https://github.com/HQUGH16FHJ/BNATAN7/security/policy`
 - 问题反馈：`https://github.com/HQUGH16FHJ/BNATAN7/issues`
+- Discussions：`https://github.com/HQUGH16FHJ/BNATAN7/discussions`
+- 公开路线图：`https://github.com/users/HQUGH16FHJ/projects/1`
+- 个人主页：`https://github.com/HQUGH16FHJ`
 - 版权中心：`https://rights.bantan.online/`
 
 ## 必须通过的检查
@@ -69,6 +72,8 @@ gh repo edit HQUGH16FHJ/BNATAN7 \
 
 - 完整 `.tar.gz` 压缩包
 - 完整 `.zip` 压缩包
+- SPDX SBOM
+- GitHub 构建来源证明
 - `SHA256SUMS.txt`
 
 ## 分支保护
