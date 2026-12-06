@@ -25,7 +25,7 @@
     row.innerHTML = [
       '<span class="uiverse-multi-label">多站同搜</span>',
       '<label class="uiverse-switch" title="开启后最多可同时选择 3 个网站">',
-      '  <input type="checkbox" checked>',
+      '  <input type="checkbox" aria-label="切换多站同搜" checked>',
       '  <span class="uiverse-switch-track">',
       '    <span class="uiverse-switch-thumb"></span>',
       '    <span class="uiverse-switch-dot"></span>',

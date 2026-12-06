@@ -28,6 +28,8 @@
     <a href="https://bantan.online/explore.html">探索绊谈</a> ·
     <a href="https://bantan.online/releases.html">版本发布</a> ·
     <a href="https://rights.bantan.online/">版权中心</a> ·
+    <a href="https://github.com/HQUGH16FHJ/BNATAN7/discussions">GitHub 社区</a> ·
+    <a href="https://github.com/users/HQUGH16FHJ/projects/1">公开路线图</a> ·
     <a href="./docs/GITHUB-OPERATIONS.md">GitHub 运维</a> ·
     <a href="./README.en.md">English</a>
   </p>
@@ -145,6 +147,8 @@ Service Worker、页面跳转和相对资源需要通过 HTTP 服务访问，不
 - `CodeQL`：分析 JavaScript 工作流中的安全问题。
 - `Dependency review`：检查拉取请求新增依赖的风险。
 - `Release assets`（发布附件）：生成可复现压缩包和 `SHA256SUMS.txt`。
+- `SBOM`：为发布内容生成 SPDX 软件物料清单。
+- `构建来源证明`：通过 GitHub Attestations 记录构建来源。
 - `视觉回归截图`：桌面和手机双视口检查横向溢出并保存页面截图。
 - `Lighthouse 性能报告`：生成性能、SEO、PWA 和最佳实践报告。
 - `HTML 结构校验`：检查关键页面的 HTML 结构和可访问名称。
@@ -168,5 +172,8 @@ Copyright (c) 2026 绊谈 Bantan. 保留所有权利。
 
 - 官方网站：[bantan.online](https://bantan.online/)
 - GitHub：[HQUGH16FHJ/BNATAN7](https://github.com/HQUGH16FHJ/BNATAN7)
+- Discussions：[GitHub 社区](https://github.com/HQUGH16FHJ/BNATAN7/discussions)
+- Projects：[公开路线图](https://github.com/users/HQUGH16FHJ/projects/1)
+- Profile：[HQUGH16FHJ](https://github.com/HQUGH16FHJ)
 - 邮箱：`g125668039@163.com`
 - 微信：`HQUGH16FHJ`
