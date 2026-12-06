@@ -1,0 +1,49 @@
+name: HTML 结构校验
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  html:
+    name: 校验静态页面
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 安装 html-validate
+        run: npm install --no-save html-validate@latest
+
+      - name: 运行 HTML 检查
+        run: |
+          npx html-validate \
+            index.html \
+            landing.html \
+            developers.html \
+            about.html \
+            releases.html \
+            changelog.html \
+            license.html \
+            | tee artifacts-html-validation.txt
+
+      - name: 上传检查日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: html-validation-report
+          path: artifacts-html-validation.txt
+          retention-days: 14
+

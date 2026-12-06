@@ -1,0 +1,19 @@
+{
+  "extends": [
+    "html-validate:document"
+  ],
+  "rules": {
+    "attribute-boolean-style": "off",
+    "heading-level": "warn",
+    "input-missing-label": "warn",
+    "missing-doctype": "off",
+    "no-inline-style": "off",
+    "no-trailing-whitespace": "off",
+    "require-sri": "off",
+    "void-style": "off",
+    "wcag/h30": "warn",
+    "wcag/h37": "warn",
+    "wcag/h63": "warn"
+  }
+}
+

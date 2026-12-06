@@ -1,0 +1,41 @@
+name: 无障碍检查
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  accessibility:
+    name: WCAG 自动检查
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 安装检查工具
+        run: |
+          npm install --no-save playwright@latest @axe-core/playwright@latest
+          npx playwright install --with-deps chromium
+
+      - name: 运行 WCAG 检查
+        run: node scripts/accessibility-check.mjs
+
+      - name: 上传无障碍报告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: accessibility-report
+          path: artifacts/accessibility/
+          retention-days: 14

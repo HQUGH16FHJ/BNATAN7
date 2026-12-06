@@ -1,0 +1,45 @@
+name: Lighthouse 性能报告
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lighthouse:
+    name: 性能、SEO 与 PWA 报告
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 启动静态站点
+        run: |
+          npx --yes http-server . -p 8080 --silent > /tmp/http-server.log 2>&1 &
+          echo $! > /tmp/http-server.pid
+          sleep 2
+          curl --fail --silent http://127.0.0.1:8080/landing.html > /dev/null
+
+      - name: 运行 Lighthouse
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: |
+            http://127.0.0.1:8080/landing.html
+            http://127.0.0.1:8080/developers.html
+          uploadArtifacts: true
+          temporaryPublicStorage: true
+
+      - name: 停止静态站点
+        if: always()
+        run: |
+          if [ -f /tmp/http-server.pid ]; then kill "$(cat /tmp/http-server.pid)" || true; fi
+

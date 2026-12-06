@@ -49,6 +49,11 @@ gh repo edit HQUGH16FHJ/BNATAN7 \
 - `Verify official site codes`
 - `CodeQL`
 - `Dependency review`：检查拉取请求中的新增依赖风险
+- `视觉回归截图`
+- `Lighthouse 性能报告`
+- `HTML 结构校验`
+- `无障碍检查`
+- `OpenSSF 安全评分`
 
 ## 发布流水线
 
