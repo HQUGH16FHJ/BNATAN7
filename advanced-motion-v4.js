@@ -37,7 +37,7 @@
     control.innerHTML = [
       '<span>完整动效</span>',
       '<label class="uiverse-switch" style="width:46px;height:24px;">',
-      '  <input type="checkbox" checked>',
+      '  <input type="checkbox" aria-label="切换完整动效" checked>',
       '  <span class="uiverse-switch-track">',
       '    <span class="uiverse-switch-thumb" style="width:16px;height:16px;"></span>',
       '    <span class="uiverse-switch-dot" style="width:9px;height:9px;"></span>',
