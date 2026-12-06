@@ -24,7 +24,7 @@ jobs:
 
       - name: 启动静态站点
         run: |
-          npx --yes http-server . -p 8080 --silent > /tmp/http-server.log 2>&1 &
+          python -m http.server 8080 --bind 127.0.0.1 > /tmp/http-server.log 2>&1 &
           echo $! > /tmp/http-server.pid
           sleep 2
           curl --fail --silent http://127.0.0.1:8080/landing.html > /dev/null
