@@ -27,14 +27,14 @@ MAJOR.MINOR.PATCH
 ## Current Release
 
 ```text
-v4.0.6
+v4.0.7
 ```
 
 ## Release Assets
 
-- `BNATAN7-v4.0.6-frontend-only.zip`
-- `BNATAN7-v4.0.6-motion-sites.zip`
-- `BNATAN7-v4.0.6-motion-sites.patch`
+- `bantan-online-v4.0.7.tar.gz`
+- `bantan-online-v4.0.7.zip`
+- `SHA256SUMS.txt`
 
 ## Rollback
 

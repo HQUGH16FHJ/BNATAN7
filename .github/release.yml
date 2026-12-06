@@ -1,0 +1,23 @@
+changelog:
+  categories:
+    - title: Product and Interface
+      labels:
+        - feature
+        - ui
+        - frontend
+    - title: Performance and Compatibility
+      labels:
+        - performance
+        - mobile
+        - compatibility
+    - title: Security and Reliability
+      labels:
+        - security
+        - reliability
+    - title: Documentation and Governance
+      labels:
+        - documentation
+        - governance
+    - title: Other Changes
+      labels:
+        - "*"

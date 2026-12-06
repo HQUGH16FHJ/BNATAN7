@@ -11,6 +11,33 @@
 <link rel="stylesheet" href="./site-pages-v1.css?v=1.1.0">
 <link rel="stylesheet" href="./premium-finish-v1.css?v=1.0.0">
 <title>开发者文档 - 绊谈 Bantan</title>
+<style>
+.github-ops{margin-top:28px;padding:clamp(20px,3vw,38px);border:1px solid rgba(56,189,248,.18);border-radius:18px;background:linear-gradient(135deg,rgba(8,15,23,.96),rgba(11,9,6,.96));box-shadow:0 22px 70px rgba(0,0,0,.32);overflow:hidden}
+.github-ops__head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:24px}
+.github-ops__eyebrow{color:#38bdf8;font-size:11px;font-weight:800;letter-spacing:.18em}
+.github-ops h2{margin:8px 0 0;color:#fff7ed;font-size:clamp(25px,3vw,38px);line-height:1.1}
+.github-ops__link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border:1px solid rgba(56,189,248,.28);border-radius:10px;color:#e0f2fe;background:rgba(56,189,248,.08);font-size:13px;font-weight:800;text-decoration:none}
+.github-ops__grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(300px,.95fr);gap:18px}
+.github-repo{position:relative;padding:22px;border:1px solid rgba(245,158,11,.18);border-radius:14px;background:rgba(255,255,255,.025)}
+.github-repo:before{content:"";position:absolute;inset:0 auto auto 0;width:4px;height:64px;background:linear-gradient(#f59e0b,#38bdf8)}
+.github-repo__id{color:#f59e0b;font:700 12px/1.4 Consolas,"SFMono-Regular",monospace;letter-spacing:.08em}
+.github-repo h3{margin:10px 0 8px;color:#fff7ed;font-size:clamp(21px,2.4vw,29px)}
+.github-repo p{margin:0;color:#aab6c4;font-size:13px;line-height:1.8}
+.github-repo__metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px}
+.github-repo__metrics div{padding:11px;border:1px solid rgba(255,255,255,.07);border-radius:9px;background:rgba(2,6,23,.46)}
+.github-repo__metrics strong{display:block;color:#e0f2fe;font:800 16px/1.2 Consolas,monospace}
+.github-repo__metrics span{display:block;margin-top:4px;color:#64748b;font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.github-terminal{min-width:0;border:1px solid rgba(56,189,248,.2);border-radius:14px;background:#020617;overflow:hidden}
+.github-terminal__bar{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid rgba(56,189,248,.12);background:#07111f}
+.github-terminal__bar i{width:8px;height:8px;border-radius:50%;background:#334155}
+.github-terminal__bar i:first-child{background:#f59e0b}.github-terminal__bar i:nth-child(2){background:#38bdf8}.github-terminal__bar i:last-child{background:#34d399}
+.github-terminal pre{margin:0;padding:18px;overflow:auto;color:#cbd5e1;font:12px/1.9 Consolas,"SFMono-Regular",monospace;white-space:pre-wrap}
+.github-terminal .cmd{color:#34d399}.github-terminal .arg{color:#fbbf24}.github-terminal .note{color:#64748b}
+.github-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
+.github-links a{display:block;padding:12px 14px;border:1px solid rgba(255,255,255,.07);border-radius:9px;color:#cbd5e1;background:rgba(255,255,255,.025);font-size:12px;font-weight:700;text-decoration:none;transition:.2s ease}
+.github-links a:hover{border-color:rgba(56,189,248,.35);color:#fff;background:rgba(56,189,248,.08);transform:translateY(-2px)}
+@media(max-width:760px){.github-ops__head{align-items:flex-start;flex-direction:column}.github-ops__grid{grid-template-columns:1fr}.github-links{grid-template-columns:repeat(2,minmax(0,1fr))}.github-repo__metrics{grid-template-columns:1fr 1fr 1fr}}
+</style>
   <link rel="stylesheet" href="./device-compat-v1.css?v=1.1.4">
   <link rel="stylesheet" href="./archive-interface-v1.css?v=1.0.4">
 </head>
@@ -20,9 +47,44 @@
   <header class="site-hero">
     <div class="site-kicker">Developer Notes</div>
     <h1 class="site-title">原生 Web，<em>静态优先</em></h1>
-    <p class="site-lead">前端由 HTML、CSS 和 JavaScript 构成，Cloudflare Pages 负责静态发布，后台和用户数据接口保持独立。</p>
-    <div class="site-actions"><a class="site-button is-primary" href="https://github.com/HQUGH16FHJ/BNATAN7" target="_blank" rel="noopener">打开 GitHub 仓库</a><a class="site-button" href="./changelog.html">查看版本记录</a></div>
+    <p class="site-lead">786+ 工具入口、原生 Web 体验、PWA 与边缘部署组成统一前端层；源码、构建、质量检查和版本发布都在 BNATAN7 仓库中完成。</p>
+    <div class="site-actions"><a class="site-button is-primary" href="https://github.com/HQUGH16FHJ/BNATAN7" target="_blank" rel="noopener">打开 BNATAN7 源码</a><a class="site-button" href="./releases.html">查看版本发布</a></div>
   </header>
+  <section class="github-ops" aria-labelledby="github-ops-title">
+    <div class="github-ops__head">
+      <div><div class="github-ops__eyebrow">GITHUB // SOURCE CONTROL // DELIVERY</div><h2 id="github-ops-title">BNATAN7 项目控制台</h2></div>
+      <a class="github-ops__link" href="https://github.com/HQUGH16FHJ/BNATAN7" target="_blank" rel="noopener">进入代码仓库 →</a>
+    </div>
+    <div class="github-ops__grid">
+      <article class="github-repo">
+        <div class="github-repo__id">REPOSITORY / HQUGH16FHJ / BNATAN7</div>
+        <h3>绊谈 · 万能枢纽</h3>
+        <p>一个以静态优先、渐进增强和移动兼容为核心的在线工具基础设施。代码、文档、自动化检查、Release 与安全策略使用同一套版本链路。</p>
+        <div class="github-repo__metrics" aria-label="仓库技术指标">
+          <div><strong>786+</strong><span>Tool Nodes</span></div>
+          <div><strong>03</strong><span>Quality Gates</span></div>
+          <div><strong>PWA</strong><span>Delivery Mode</span></div>
+        </div>
+      </article>
+      <div class="github-terminal" aria-label="仓库克隆命令">
+        <div class="github-terminal__bar" aria-hidden="true"><i></i><i></i><i></i></div>
+        <pre><span class="note"># clone &amp; run locally</span>
+<span class="cmd">git clone</span> <span class="arg">https://github.com/HQUGH16FHJ/BNATAN7.git</span>
+<span class="cmd">cd</span> BNATAN7
+<span class="cmd">python</span> -m http.server 8000
+
+<span class="note"># quality checks</span>
+<span class="cmd">Actions</span> → Site quality / CodeQL
+<span class="note">official domain:</span> <span class="arg">bantan.online</span></pre>
+      </div>
+    </div>
+    <div class="github-links">
+      <a href="https://github.com/HQUGH16FHJ/BNATAN7" target="_blank" rel="noopener">Repository</a>
+      <a href="https://github.com/HQUGH16FHJ/BNATAN7/releases" target="_blank" rel="noopener">Releases</a>
+      <a href="https://github.com/HQUGH16FHJ/BNATAN7/actions" target="_blank" rel="noopener">Actions</a>
+      <a href="https://github.com/HQUGH16FHJ/BNATAN7/security/policy" target="_blank" rel="noopener">Security</a>
+    </div>
+  </section>
   <section class="site-grid">
     <div class="site-card"><div class="site-card__inner"><div class="site-card__icon">HTML</div><h3>静态页面</h3><p>landing、index、about、license、changelog 和新增探索页面。</p><div class="site-card__meta"><span>Frontend</span><span>01</span></div></div></div>
     <div class="site-card"><div class="site-card__inner"><div class="site-card__icon">CSS</div><h3>统一视觉系统</h3><p>体验层、档案馆、域名网络和精致度层按职责拆分。</p><div class="site-card__meta"><span>Design</span><span>02</span></div></div></div>

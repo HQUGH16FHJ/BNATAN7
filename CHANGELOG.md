@@ -2,6 +2,15 @@
 
 All notable project changes are documented here.
 
+## Unreleased
+
+### Changed
+
+- Rebuilt the GitHub README as a technology-focused project control surface with system snapshot, architecture, capability matrix, repository map and quality gates
+- Added a BNATAN7 repository console to `developers.html`
+- Pointed every public GitHub entry to `HQUGH16FHJ/BNATAN7` instead of the GitHub homepage
+- Added categorized GitHub release notes and updated repository operations guidance
+
 ## v4.0.7 - 2026-09-19
 
 ### Added

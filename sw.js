@@ -1,4 +1,4 @@
-const CACHE_NAME = 'bantan-static-v4.0.28-remove-studio';
+const CACHE_NAME = 'bantan-static-v4.0.29-github-console';
 const CORE_ASSETS = [
   '/',
   '/landing.html',

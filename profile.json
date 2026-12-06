@@ -13,7 +13,7 @@
   },
   "links": [
     { "label": "官方网站", "value": "bantan.online", "href": "https://bantan.online/" },
-    { "label": "GitHub", "value": "HQUGH16FHJ", "href": "https://github.com/HQUGH16FHJ" },
+    { "label": "GitHub / Source", "value": "HQUGH16FHJ/BNATAN7", "href": "https://github.com/HQUGH16FHJ/BNATAN7" },
     { "label": "版权中心", "value": "rights.bantan.online", "href": "https://rights.bantan.online/" },
     { "label": "微信", "value": "HQUGH16FHJ", "copy": true },
     { "label": "QQ", "value": "1429616034", "copy": true },

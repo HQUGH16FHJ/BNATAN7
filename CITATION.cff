@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you reference this project in research, documentation, or another publication, cite it as follows."
 title: "绊谈 · 万能枢纽"
-abstract: "A Chinese online tool hub providing AI, search, developer, education, lifestyle, gaming, and productivity utilities."
+abstract: "A static-first Chinese online tool hub with 786+ utilities, AI assistance, search navigation, PWA delivery, rights verification, and automated GitHub workflows."
 type: software
 authors:
   - family-names: Bantan
@@ -12,7 +12,7 @@ repository-code: "https://github.com/HQUGH16FHJ/BNATAN7"
 url: "https://bantan.online/"
 license: "LicenseRef-Bantan-Proprietary"
 license-url: "https://github.com/HQUGH16FHJ/BNATAN7/blob/main/LICENSE"
-version: "4.0.5"
+version: "4.0.7"
 date-released: "2026-09-19"
 keywords:
   - online-tools
@@ -21,3 +21,5 @@ keywords:
   - productivity
   - developer-tools
   - chinese
+  - cloudflare-pages
+  - github-actions
