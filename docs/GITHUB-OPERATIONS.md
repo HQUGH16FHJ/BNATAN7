@@ -8,7 +8,7 @@
 | 产品 | 绊谈 · 万能枢纽 |
 | 官网 | `https://bantan.online/` |
 | 简介 | `绊谈 · 万能枢纽｜786+ 中文在线工具、AI 助手、PWA、数字版权中心与自动化发布。` |
-| 社交预览图 | `og-image.png` |
+| 社交预览图 | `docs/github-social-preview.png`（1280×640） |
 
 推荐 Topics：
 

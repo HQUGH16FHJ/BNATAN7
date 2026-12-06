@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>BNATAN7 GitHub Social Preview</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    width: 1280px;
+    height: 640px;
+    margin: 0;
+    overflow: hidden;
+  }
+  body {
+    position: relative;
+    color: #f8fafc;
+    background:
+      linear-gradient(rgba(56,189,248,.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(56,189,248,.05) 1px, transparent 1px),
+      radial-gradient(circle at 83% 18%, rgba(56,189,248,.18), transparent 32%),
+      radial-gradient(circle at 8% 88%, rgba(245,158,11,.2), transparent 34%),
+      #030712;
+    background-size: 42px 42px, 42px 42px, auto, auto, auto;
+    font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  }
+  body:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border: 1px solid rgba(56,189,248,.18);
+    pointer-events: none;
+  }
+  .shell {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    padding: 54px 62px;
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    gap: 46px;
+  }
+  .kicker {
+    color: #38bdf8;
+    font: 700 14px/1.4 Consolas, monospace;
+    letter-spacing: .18em;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 22px;
+  }
+  .mark {
+    width: 66px;
+    height: 66px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(245,158,11,.42);
+    border-radius: 14px;
+    color: #fbbf24;
+    background: rgba(245,158,11,.08);
+    box-shadow: 0 0 34px rgba(245,158,11,.18);
+    font-size: 34px;
+    font-weight: 900;
+  }
+  h1 {
+    margin: 0;
+    font-size: 48px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  h1 span { color: #f59e0b; }
+  .headline {
+    max-width: 680px;
+    margin: 44px 0 0;
+    font-size: 57px;
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+  }
+  .headline span {
+    color: #38bdf8;
+  }
+  .lead {
+    max-width: 650px;
+    margin: 20px 0 0;
+    color: #94a3b8;
+    font-size: 19px;
+    line-height: 1.7;
+  }
+  .stack {
+    margin-top: 28px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+  .stack span {
+    padding: 8px 12px;
+    border: 1px solid rgba(56,189,248,.2);
+    border-radius: 6px;
+    color: #bae6fd;
+    background: rgba(56,189,248,.06);
+    font: 700 12px/1 Consolas, monospace;
+  }
+  .terminal {
+    align-self: center;
+    overflow: hidden;
+    border: 1px solid rgba(56,189,248,.25);
+    border-radius: 14px;
+    background: rgba(2,6,23,.88);
+    box-shadow: 0 28px 80px rgba(0,0,0,.46);
+  }
+  .terminal-bar {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    height: 42px;
+    padding: 0 16px;
+    border-bottom: 1px solid rgba(56,189,248,.14);
+    background: rgba(15,23,42,.9);
+  }
+  .terminal-bar i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #334155;
+  }
+  .terminal-bar i:nth-child(1) { background: #f59e0b; }
+  .terminal-bar i:nth-child(2) { background: #38bdf8; }
+  .terminal-bar i:nth-child(3) { background: #34d399; }
+  .terminal-bar em {
+    margin-left: auto;
+    color: #475569;
+    font: normal 11px/1 Consolas, monospace;
+  }
+  pre {
+    margin: 0;
+    padding: 22px;
+    color: #cbd5e1;
+    font: 14px/1.9 Consolas, monospace;
+  }
+  .green { color: #34d399; }
+  .amber { color: #fbbf24; }
+  .blue { color: #38bdf8; }
+  .muted { color: #64748b; }
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 0 22px 22px;
+  }
+  .metric {
+    padding: 14px;
+    border: 1px solid rgba(255,255,255,.07);
+    border-radius: 8px;
+    background: rgba(255,255,255,.025);
+  }
+  .metric strong {
+    display: block;
+    color: #f8fafc;
+    font: 900 22px/1.1 Consolas, monospace;
+  }
+  .metric span {
+    display: block;
+    margin-top: 7px;
+    color: #64748b;
+    font-size: 10px;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  .footer {
+    position: absolute;
+    right: 62px;
+    bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #64748b;
+    font: 700 13px/1 Consolas, monospace;
+  }
+  .footer b {
+    color: #f59e0b;
+    font-weight: 800;
+  }
+</style>
+</head>
+<body>
+  <main class="shell">
+    <section>
+      <div class="kicker">GITHUB // INFRASTRUCTURE // RELEASE</div>
+      <div class="brand">
+        <div class="mark">绊</div>
+        <h1>BNATAN7 <span>//</span> 绊谈在线</h1>
+      </div>
+      <div class="headline">把 <span>786+ 工具节点</span><br>装进一套基础设施</div>
+      <p class="lead">静态优先 · AI 助手 · PWA · 数字版权 · 自动化发布</p>
+      <div class="stack">
+        <span>HTML / CSS / JS</span>
+        <span>CLOUDFLARE PAGES</span>
+        <span>GITHUB ACTIONS</span>
+        <span>CODEQL</span>
+        <span>OPENSSF SCORECARD</span>
+      </div>
+    </section>
+
+    <section class="terminal" aria-label="BNATAN7 repository terminal">
+      <div class="terminal-bar"><i></i><i></i><i></i><em>bnatan7 / main</em></div>
+      <pre><span class="muted"># repository status</span>
+<span class="green">$</span> git remote -v
+origin <span class="amber">HQUGH16FHJ/BNATAN7</span>
+
+<span class="muted"># production surface</span>
+<span class="green">$</span> open <span class="blue">https://bantan.online</span>
+
+<span class="muted"># quality gates</span>
+<span class="green">[PASS]</span> validate
+<span class="green">[PASS]</span> CodeQL
+<span class="green">[PASS]</span> accessibility
+<span class="green">[PASS]</span> visual regression</pre>
+      <div class="metrics">
+        <div class="metric"><strong>786+</strong><span>Tool Nodes</span></div>
+        <div class="metric"><strong>PWA</strong><span>Delivery</span></div>
+        <div class="metric"><strong>24/7</strong><span>Edge</span></div>
+      </div>
+    </section>
+  </main>
+  <div class="footer"><b>BANTAN.ONLINE</b><span>CONNECT NEEDS · LIGHT POSSIBILITIES</span></div>
+</body>
+</html>
