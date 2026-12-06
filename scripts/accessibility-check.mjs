@@ -53,9 +53,10 @@ const summary = [];
 let blockingIssues = 0;
 
 for (const target of targets) {
-  const page = await browser.newPage({
+  const context = await browser.newContext({
     viewport: { width: 1440, height: 1000 }
   });
+  const page = await context.newPage();
   await page.goto(`http://127.0.0.1:${port}${target.path}`, {
     waitUntil: 'networkidle',
     timeout: 30000
@@ -78,7 +79,7 @@ for (const target of targets) {
     violations: results.violations.length,
     blocking: blocking.length
   });
-  await page.close();
+  await context.close();
 }
 
 await browser.close();
