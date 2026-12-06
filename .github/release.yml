@@ -1,23 +1,23 @@
 changelog:
   categories:
-    - title: Product and Interface
+    - title: 产品与界面
       labels:
         - feature
         - ui
         - frontend
-    - title: Performance and Compatibility
+    - title: 性能与兼容性
       labels:
         - performance
         - mobile
         - compatibility
-    - title: Security and Reliability
+    - title: 安全与可靠性
       labels:
         - security
         - reliability
-    - title: Documentation and Governance
+    - title: 文档与治理
       labels:
         - documentation
         - governance
-    - title: Other Changes
+    - title: 其他变更
       labels:
         - "*"

@@ -1,37 +1,38 @@
-# Code of Conduct
+# 行为规范
 
-## Our Standard
+## 基本标准
 
-Participation in this project should remain respectful, constructive, and focused on improving the product.
+参与本项目时应保持尊重、建设性，并围绕产品和用户体验展开讨论。
 
-Examples of positive behavior:
+值得鼓励的行为：
 
-- Giving clear technical feedback
-- Respecting different devices, languages, and accessibility needs
-- Accepting correction and revising conclusions when evidence changes
-- Keeping discussions relevant to the repository
+- 提供清晰、可验证的技术反馈
+- 尊重不同设备、语言和无障碍需求
+- 证据变化时接受纠正并更新结论
+- 让讨论保持在与仓库相关的范围内
 
-Examples of unacceptable behavior:
+不可接受的行为：
 
-- Harassment, threats, discrimination, or personal attacks
-- Publishing private information without permission
-- Submitting secrets, private user data, or malicious code
-- Spam, deception, or deliberate disruption
-- Encouraging illegal, harmful, or abusive use of the project
+- 骚扰、威胁、歧视或人身攻击
+- 未经允许公开他人隐私信息
+- 提交密钥、私人用户数据或恶意代码
+- 垃圾信息、欺骗或故意破坏讨论
+- 鼓励违法、有害或滥用项目的使用方式
 
-## Scope
+## 适用范围
 
-This code applies to issues, pull requests, discussions, reviews, and other spaces managed by the project.
+本规范适用于 Issues、拉取请求、Discussions、代码审查和其他由项目管理的空间。
 
-## Enforcement
+## 处理方式
 
-Report conduct problems privately to:
+请私下报告行为问题：
 
-- Email: g125668039@163.com
-- GitHub: [@HQUGH16FHJ](https://github.com/HQUGH16FHJ)
+- 邮箱：`g125668039@163.com`
+- GitHub：[@HQUGH16FHJ](https://github.com/HQUGH16FHJ)
 
-Maintainers may edit or remove content, close discussions, reject contributions, or restrict participation when necessary.
+维护者可在必要时编辑或删除内容、关闭讨论、拒绝贡献或限制参与权限。
 
-## Commitment
+## 基本原则
 
-Technical disagreement is welcome. Personal hostility is not.
+欢迎技术分歧，不接受人身敌意。
+

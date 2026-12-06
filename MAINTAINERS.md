@@ -1,24 +1,25 @@
-# Maintainers
+# 维护者
 
-## Project Owner
+## 项目所有者
 
 - [@HQUGH16FHJ](https://github.com/HQUGH16FHJ)
-- Role: owner, maintainer, release manager, security contact
-- Scope: frontend, documentation, branding, deployment, repository governance
+- 角色：所有者、维护者、发布管理员、安全联系人
+- 范围：前端、文档、品牌、部署与仓库治理
 
-## Maintainer Responsibilities
+## 维护职责
 
-- Review issues and pull requests
-- Protect user data and backend contracts
-- Keep documentation and releases current
-- Verify desktop, tablet, mobile, WeChat, and Android Edge
-- Maintain license and brand integrity
-- Handle security reports privately
+- 审核 Issues 和拉取请求
+- 保护用户数据与后端契约
+- 保持文档和版本信息最新
+- 验证桌面、平板、手机、微信和 Android Edge
+- 维护许可证与品牌完整性
+- 私下处理安全报告
 
-## Code Ownership
+## 代码所有权
 
-The repository uses `.github/CODEOWNERS` to route all changes to the project owner.
+仓库使用 `.github/CODEOWNERS` 将改动指派给项目所有者审核。
 
-## Becoming a Maintainer
+## 成为维护者
 
-Maintainer access is granted only by the project owner. Consistent, high-quality contributions may be considered, but contributing does not automatically grant ownership or redistribution rights.
+维护者权限仅由项目所有者授予。持续、高质量的贡献可以作为参考，但贡献本身不会自动获得所有权或二次分发权。
+

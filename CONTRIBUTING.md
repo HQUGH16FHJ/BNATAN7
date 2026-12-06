@@ -1,54 +1,55 @@
-# Contributing
+# 贡献指南
 
-Thank you for helping improve 绊谈 · 万能枢纽.
+感谢你帮助改进绊谈 · 万能枢纽。
 
-This repository is released under the Bantan Proprietary License. Contributions do not grant permission to copy, redistribute, commercialize, or remove branding from the project.
+本仓库采用绊谈专有许可证。提交贡献不代表获得复制、二次分发、商业使用或移除品牌标识的授权。
 
-## Before Contributing
+## 开始之前
 
-1. Read the [LICENSE](./LICENSE).
-2. Search existing issues before opening a new one.
-3. Use an issue to describe significant changes before writing a large patch.
-4. Do not modify backend, VIP, registration, API, KV, or user-data behavior unless the task explicitly requires it.
+1. 阅读 [LICENSE](./LICENSE)。
+2. 提交新问题前先搜索已有 Issues。
+3. 较大改动请先通过 Issue 说明目标，再编写补丁。
+4. 未经明确授权，不要修改后台、VIP、注册登录、API、KV 或用户数据行为。
 
-## Pull Requests
+## 拉取请求
 
-A pull request should:
+一个拉取请求应当：
 
-- Focus on one clear problem
-- Explain the user-visible behavior change
-- List affected pages and files
-- Include desktop, tablet, and mobile verification
-- Avoid unrelated formatting or generated-file churn
-- Preserve the existing brand and visual language
-- Include screenshots for visual changes
-- State whether the change affects the backend or user data
+- 只解决一个明确问题
+- 说明用户能感知到的行为变化
+- 列出受影响的页面和文件
+- 包含桌面、平板和手机验证结果
+- 避免无关格式化和生成文件噪声
+- 保持现有品牌与视觉语言
+- 视觉改动附带修改前后截图
+- 明确说明是否影响后端或用户数据
 
-## Local Verification
+## 本地验证
 
-At minimum, verify:
+至少检查：
 
-- No JavaScript errors on changed pages
-- No unintended horizontal overflow
-- Keyboard navigation still works
-- Reduced-motion mode remains usable
-- PWA cache updates do not serve stale scripts
-- Existing login and routing behavior is unchanged
+- 修改页面没有 JavaScript 错误
+- 没有意外横向溢出
+- 键盘导航仍然可用
+- 减少动态效果模式仍然可操作
+- PWA 缓存不会继续返回旧脚本
+- 原有登录和路由行为不变
 
-## Commit Messages
+## 提交信息
 
-Use concise, action-oriented messages:
+使用简洁、动作导向的提交信息：
 
 ```text
-Add archive reading progress
-Fix mobile overflow in tool cards
-Update changelog and license links
+增加归档阅读进度
+修复手机端工具卡溢出
+更新更新日志和许可证链接
 ```
 
-## Reporting Problems
+## 问题反馈
 
-- Bugs: use the Bug Report issue template
-- Feature requests: use the Feature Request issue template
-- Security issues: follow [SECURITY.md](./SECURITY.md)
+- 程序缺陷：使用“缺陷报告”模板
+- 功能建议：使用“功能建议”模板
+- 安全问题：按照 [SECURITY.md](./SECURITY.md) 私下报告
 
-Please read [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) before participating.
+参与项目前请阅读 [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md)。
+

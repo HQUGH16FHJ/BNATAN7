@@ -1,41 +1,42 @@
-# Release Process
+# 发布流程
 
-## Versioning
+## 版本规则
 
-The project uses semantic versions:
+项目采用语义化版本：
 
 ```text
-MAJOR.MINOR.PATCH
+主版本.次版本.修订版本
 ```
 
-- MAJOR: incompatible product or architecture changes
-- MINOR: new user-facing features
-- PATCH: fixes, documentation, security, or cache updates
+- 主版本：不兼容的产品或架构变化
+- 次版本：新的用户功能
+- 修订版本：修复、文档、安全或缓存更新
 
-## Release Checklist
+## 发布检查
 
-1. Confirm the version in `README.md`, `CHANGELOG.md`, and `sw.js`.
-2. Run desktop, tablet, mobile, WeChat, and Edge checks.
-3. Confirm no unintended console errors or horizontal overflow.
-4. Confirm login, VIP, registration, API, and data behavior is unchanged.
-5. Build the frontend-only, full repository, and patch packages.
-6. Record SHA-256 hashes.
-7. Create the Git tag and GitHub Release.
-8. Attach all release assets.
-9. Verify the release page and repository homepage.
+1. 核对 `README.md`、`CHANGELOG.md` 和 `sw.js` 中的版本信息。
+2. 完成桌面、平板、手机、微信和 Edge 检查。
+3. 确认没有意外控制台错误或横向溢出。
+4. 确认登录、VIP、注册、API 和数据行为未改变。
+5. 生成前端包、完整仓库包和补丁包。
+6. 记录 SHA-256 校验值。
+7. 创建 Git 标签和 GitHub Release。
+8. 上传所有发布附件。
+9. 验证发布页与仓库首页。
 
-## Current Release
+## 当前版本
 
 ```text
 v4.0.7
 ```
 
-## Release Assets
+## 发布附件
 
 - `bantan-online-v4.0.7.tar.gz`
 - `bantan-online-v4.0.7.zip`
 - `SHA256SUMS.txt`
 
-## Rollback
+## 回滚
 
-Keep the previous stable release and deployment package until the new version has been verified in production.
+新版本在生产环境验证完成前，应保留上一稳定版本和部署包。
+

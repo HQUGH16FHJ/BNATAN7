@@ -1,41 +1,42 @@
-name: Feature request
-description: Suggest a focused improvement for the repository or frontend.
-title: "[Feature]: "
+name: 功能建议
+description: 为仓库或前端提出聚焦、可执行的改进建议。
+title: "[建议] "
 labels:
   - enhancement
 body:
   - type: textarea
     id: problem
     attributes:
-      label: User problem
-      description: What problem should this feature solve?
+      label: 用户问题
+      description: 这个功能需要解决什么问题？
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: Proposed solution
-      description: Describe the expected behavior and interaction.
+      label: 建议方案
+      description: 描述期望的行为和交互方式。
     validations:
       required: true
   - type: dropdown
     id: area
     attributes:
-      label: Area
+      label: 影响范围
       options:
-        - Tool navigation
-        - AI assistant
-        - User interface
-        - PWA and offline
-        - Accessibility
-        - Documentation
-        - GitHub workflow
+        - 工具导航
+        - AI 小绊谈
+        - 用户界面
+        - PWA 与离线
+        - 无障碍
+        - 文档
+        - GitHub 工作流
     validations:
       required: true
   - type: checkboxes
     id: boundaries
     attributes:
-      label: Boundary check
+      label: 边界确认
       options:
-        - label: This request does not require changing VIP, registration, API, KV, or user data without explicit approval.
+        - label: 本建议不会在未获明确批准时修改 VIP、注册登录、API、KV 或用户数据。
           required: true
+

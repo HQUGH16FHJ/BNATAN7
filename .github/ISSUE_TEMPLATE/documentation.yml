@@ -1,0 +1,28 @@
+name: 文档问题
+description: 报告错误、过时或难以理解的文档内容。
+title: "[文档] "
+labels:
+  - documentation
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 相关文档
+      placeholder: README.md、DEPLOYMENT.md、docs/FAQ.md……
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 需要修正的内容
+      description: 指出错误、过时信息、缺失步骤或难以理解的部分。
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: 建议修改
+      description: 如果方便，请给出建议文字或结构。
+    validations:
+      required: false
+

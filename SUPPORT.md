@@ -1,33 +1,34 @@
-# Support
+# 支持与帮助
 
-## Getting Help
+## 获取帮助
 
-Before opening an issue:
+提交 Issue 前：
 
-1. Check the [README](./README.md).
-2. Search existing issues.
-3. Review [DEPLOYMENT.md](./DEPLOYMENT.md) for deployment problems.
-4. Review [PRIVACY.md](./PRIVACY.md) for data and browser-storage questions.
+1. 阅读 [README](./README.md)。
+2. 搜索已有 Issues。
+3. 部署问题先查看 [DEPLOYMENT.md](./DEPLOYMENT.md)。
+4. 数据与浏览器存储问题先查看 [PRIVACY.md](./PRIVACY.md)。
 
-## Bug Reports
+## 缺陷报告
 
-Use the Bug Report issue template and include:
+请使用 GitHub 的“缺陷报告”模板，并提供：
 
-- Browser and version
-- Device and screen size
-- Page URL or file
-- Reproduction steps
-- Expected and actual result
-- Console errors when available
+- 浏览器名称和版本
+- 设备与屏幕尺寸
+- 页面 URL 或文件路径
+- 复现步骤
+- 预期结果和实际结果
+- 可用时附上控制台错误
 
-## Feature Requests
+## 功能建议
 
-Use the Feature Request issue template. Explain the user problem before proposing the implementation.
+请使用“功能建议”模板。先说明用户问题，再描述准备采用的实现方案。
 
-## Security or Privacy
+## 安全与隐私
 
-Do not open a public issue. Follow [SECURITY.md](./SECURITY.md).
+不要创建公开 Issue。请按照 [SECURITY.md](./SECURITY.md) 私下报告。
 
-## Project Boundary
+## 项目边界
 
-This repository contains a personal copyrighted project. Support does not grant permission to redistribute, commercialize, or remove branding.
+本仓库是受版权保护的个人项目。获得技术支持不代表获得二次分发、商业使用或移除品牌标识的授权。
+

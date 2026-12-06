@@ -1,31 +1,32 @@
-## Summary
+## 变更摘要
 
-Describe the problem and the user-visible outcome.
+说明问题、改动内容和用户可见结果。
 
-## Scope
+## 影响范围
 
-- [ ] Frontend only
-- [ ] Repository documentation only
-- [ ] Backend contract affected
-- [ ] User data affected
+- [ ] 仅前端
+- [ ] 仅仓库文档
+- [ ] 影响后端契约
+- [ ] 影响用户数据
 
-## Verification
+## 验证结果
 
-- [ ] Desktop
-- [ ] Tablet
-- [ ] Mobile
-- [ ] WeChat or Android Edge
-- [ ] No unintended horizontal overflow
-- [ ] No new console errors
+- [ ] 桌面端
+- [ ] 平板端
+- [ ] 手机端
+- [ ] 微信或 Android Edge
+- [ ] 没有意外横向溢出
+- [ ] 没有新增控制台错误
 
-## Checklist
+## 检查清单
 
-- [ ] The change follows the existing design language
-- [ ] Existing login, VIP, and registration behavior is unchanged
-- [ ] No secret or private user data is included
-- [ ] The Bantan Proprietary License is respected
-- [ ] Documentation was updated when needed
+- [ ] 保持现有设计语言
+- [ ] 未改变登录、VIP 和注册行为
+- [ ] 未包含密钥或私人用户数据
+- [ ] 遵守绊谈专有许可证
+- [ ] 必要时已更新文档
 
-## Screenshots
+## 截图
 
-Add before and after screenshots for visual changes.
+视觉改动请附上修改前后截图。
+

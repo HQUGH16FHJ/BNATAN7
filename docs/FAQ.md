@@ -1,29 +1,30 @@
-# FAQ
+# 常见问题
 
-## Is 绊谈 free?
+## 绊谈免费吗？
 
-The public tool hub and basic tools are free. Some hosted AI or VIP features may depend on the production account policy.
+公开工具入口和基础工具免费使用。部分云端 AI 或 VIP 功能可能取决于生产账号策略。
 
-## How many tools are available?
+## 现在有多少个工具？
 
-The current interface reports 786 entries: 650 external tool cards and 136 built-in tools.
+当前界面包含 786 个入口：650 个外链工具卡和 136 个内置工具。
 
-## Does this repository contain the backend?
+## 仓库包含后端吗？
 
-The repository includes frontend files and selected backend integration files, but frontend changes must not silently alter registration, VIP, API, KV, or user-data contracts.
+仓库包含前端文件和部分后端集成代码，但前端改动不得静默改变注册、VIP、API、KV 或用户数据契约。
 
-## Why does WeChat show its own bottom bar?
+## 微信底部为什么有自己的工具栏？
 
-That bar is part of the WeChat in-app browser. A website cannot remove the WeChat client toolbar. Website-owned mobile navigation has been removed.
+该工具栏属于微信内置浏览器，网站无法移除微信客户端工具栏。网站自己添加的手机导航已经移除。
 
-## Why did the tool counter show 73?
+## 为什么工具数量曾经显示 73？
 
-An animation previously overwrote the live count with the old static value. It was fixed in v4.0.1 and now reports 786.
+旧版动画会用静态旧值覆盖实时数量。该问题已在前端 v4.0.1 修复，现在显示 786。
 
-## Can I redistribute the project?
+## 可以二次分发这个项目吗？
 
-No. The project uses the Bantan Proprietary License. Personal use, study, and small-circle sharing are allowed; commercial use and redistribution are not.
+不可以。项目采用绊谈专有许可证，允许个人使用、学习和小范围分享，不允许商业使用或二次分发。
 
-## How do I report a security problem?
+## 如何报告安全问题？
 
-Use the private process in [SECURITY.md](../SECURITY.md).
+请按照 [SECURITY.md](../SECURITY.md) 中的私下报告流程处理。
+

@@ -1,39 +1,40 @@
-# Privacy
+# 隐私说明
 
-This document explains the privacy behavior of the repository and public website.
+本文说明仓库与公开网站的隐私处理方式。
 
-## Browser Storage
+## 浏览器存储
 
-The frontend may use `localStorage` or `sessionStorage` for:
+前端可能使用 `localStorage` 或 `sessionStorage` 保存：
 
-- Login session state
-- User preferences
-- Recently used tools
-- Pending search terms
-- Motion and theme preferences
-- Local profile customization
+- 登录会话状态
+- 用户偏好
+- 最近使用工具
+- 待处理搜索词
+- 动效与主题偏好
+- 本地个人资料定制
 
-Clearing browser storage may reset these local settings.
+清除浏览器存储后，这些本地设置可能被重置。
 
-## AI Features
+## AI 功能
 
-When using the hosted AI mode, the message needed to answer the request may be sent to the configured AI service or project proxy. Do not submit passwords, identity documents, financial details, medical records, private keys, or other sensitive information to an AI conversation.
+使用云端 AI 模式时，回答所需的对话内容可能发送到配置的 AI 服务或项目代理。请不要向 AI 对话提交密码、身份证件、财务资料、医疗记录、私钥或其他敏感信息。
 
-Local knowledge-base mode does not require a remote AI request.
+本地知识库模式不需要远程 AI 请求。
 
-## Third-Party Services
+## 第三方服务
 
-The website contains links to third-party websites, AI services, tools, media, and assets. Those services have their own terms and privacy policies. Visiting them is outside the control of this repository.
+网站包含第三方网站、AI 服务、工具、媒体和资源链接。这些服务有自己的条款和隐私政策，访问行为不受本仓库控制。
 
-## Data Sale
+## 数据出售
 
-This project does not sell personal information.
+本项目不会出售个人信息。
 
-## Security
+## 安全
 
-Report suspected data exposure or privacy issues using [SECURITY.md](./SECURITY.md).
+如发现数据暴露或隐私问题，请按照 [SECURITY.md](./SECURITY.md) 私下报告。
 
-## Contact
+## 联系方式
 
-- Email: g125668039@163.com
-- Website: https://bantan.online/
+- 邮箱：`g125668039@163.com`
+- 官网：https://bantan.online/
+

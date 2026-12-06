@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you reference this project in research, documentation, or another publication, cite it as follows."
+message: "如果在研究、文档或其他出版物中引用本项目，请使用以下信息。"
 title: "绊谈 · 万能枢纽"
-abstract: "A static-first Chinese online tool hub with 786+ utilities, AI assistance, search navigation, PWA delivery, rights verification, and automated GitHub workflows."
+abstract: "面向中文用户的静态优先在线工具枢纽，包含 786+ 工具、AI 助手、搜索导航、PWA 交付、数字版权验证和 GitHub 自动化工作流。"
 type: software
 authors:
   - family-names: Bantan

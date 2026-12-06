@@ -1,30 +1,31 @@
-# Governance
+# 项目治理
 
-## Project Ownership
+## 项目所有权
 
-绊谈 · 万能枢纽 is maintained by 绊谈 Bantan. Final decisions on branding, licensing, architecture, public releases, and backend contracts belong to the project owner.
+绊谈 · 万能枢纽由绊谈 Bantan 维护。品牌、许可证、架构、公开发布和后端契约的最终决定权属于项目所有者。
 
-## Decision Levels
+## 决策层级
 
-| Change | Decision |
+| 变更类型 | 决策方式 |
 |---|---|
-| Documentation, typos, accessibility fixes | Maintainer review |
-| Frontend components and visual changes | Maintainer review and cross-device verification |
-| Shared navigation, cache, authentication, VIP, or API behavior | Project owner approval |
-| License and branding changes | Project owner only |
+| 文档、错别字、无障碍修复 | 维护者审核 |
+| 前端组件与视觉改动 | 维护者审核并完成多端验证 |
+| 全局导航、缓存、登录、VIP 或 API 行为 | 项目所有者批准 |
+| 许可证与品牌变更 | 仅项目所有者决定 |
 
-## Review Principles
+## 审查原则
 
-- Preserve the existing product and visual language.
-- Keep backend and frontend boundaries explicit.
-- Prefer measurable improvements over broad rewrites.
-- Do not introduce secrets into client files.
-- Require evidence for cross-device or caching changes.
+- 保持现有产品和视觉语言。
+- 明确前端与后端边界。
+- 优先采用可测量的改进，避免大范围重写。
+- 不向客户端文件引入密钥。
+- 跨设备或缓存改动必须提供验证证据。
 
-## Release Authority
+## 发布权限
 
-Only the project owner may publish official releases, signed tags, or production deployment packages.
+只有项目所有者可以发布正式版本、签名标签或生产部署包。
 
-## Conflict Resolution
+## 冲突处理
 
-Technical disagreement should be resolved with reproducible evidence. If no consensus is reached, the project owner makes the final decision.
+技术分歧应通过可复现证据解决。无法达成共识时，由项目所有者作出最终决定。
+

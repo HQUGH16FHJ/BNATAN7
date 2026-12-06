@@ -1,56 +1,57 @@
-# Design System
+# 设计系统
 
-## Direction
+## 设计方向
 
-绊谈 uses a deep, warm-dark interface with aurora blue, amber, coral, and emerald accents. The design language balances a calm reading surface with expressive motion at key entry points.
+绊谈采用深色暖调界面，以极光蓝、琥珀、珊瑚和翡翠绿作为强调色。整体在平静的阅读底色与关键入口的动效之间取得平衡。
 
-## Principles
+## 设计原则
 
-- Brand first: every major surface should feel recognizably 绊谈.
-- Motion with purpose: movement should explain hierarchy, state, or navigation.
-- Dense but readable: tool pages prioritize scanning and fast access.
-- Familiar controls: buttons, selects, switches, and dialogs retain native expectations.
-- Calm fallback: visual effects must preserve a usable static fallback.
+- 品牌优先：每个主要界面都应具有明确的绊谈识别度。
+- 动效有目的：动画应解释层级、状态或导航变化。
+- 高密度但可读：工具页面优先保证扫描和快速访问。
+- 控件符合直觉：按钮、选择器、开关和弹窗保持用户熟悉的操作方式。
+- 静态降级：视觉效果不可用时，页面仍必须完整可操作。
 
-## Color Roles
+## 颜色角色
 
-| Role | Color |
+| 角色 | 色值 |
 |---|---|
-| Background | `#0a0805` |
-| Primary text | `#fff7ed` |
-| Secondary text | `#d6c7b8` |
-| Amber accent | `#f59e0b` |
-| Aurora blue | `#38bdf8` |
-| Coral accent | `#fb7185` |
-| Success | `#34d399` |
+| 背景 | `#0a0805` |
+| 主文字 | `#fff7ed` |
+| 次文字 | `#d6c7b8` |
+| 琥珀强调 | `#f59e0b` |
+| 极光蓝 | `#38bdf8` |
+| 珊瑚强调 | `#fb7185` |
+| 成功状态 | `#34d399` |
 
-## Type Scale
+## 字号层级
 
-- Page title: 32-48px
-- Section heading: 20-32px
-- Card title: 14-18px
-- Body: 13-16px
-- Metadata: 10-12px
+- 页面标题：32-48px
+- 区块标题：20-32px
+- 卡片标题：14-18px
+- 正文：13-16px
+- 辅助信息：10-12px
 
-## Radius and Spacing
+## 圆角与间距
 
-- Small control: 8-12px
-- Standard card: 16-20px
-- Large archive panel: 20-28px
-- Section spacing: 40-72px
+- 小控件：8-12px
+- 标准卡片：16-20px
+- 大型归档面板：20-28px
+- 区块间距：40-72px
 
-## Motion
+## 动效
 
-- Entrances use exponential ease-out
-- Hover effects should communicate state
-- Mobile must avoid automatic horizontal page overflow
-- `prefers-reduced-motion` must remain functional
-- Continuous background effects should not block reading
+- 入场动画使用指数缓出曲线
+- 悬停效果应表达真实状态变化
+- 手机端不得因动画产生横向溢出
+- `prefers-reduced-motion` 模式下必须保持可用
+- 持续背景特效不能影响阅读
 
-## Accessibility
+## 无障碍
 
-- Keyboard focus must remain visible
-- Color cannot be the only state indicator
-- Interactive controls need accessible names
-- Overlay dialogs must be dismissible
-- Text and controls must remain readable on mobile
+- 键盘焦点必须清晰可见
+- 不能只靠颜色表达状态
+- 交互控件需要可访问名称
+- 覆盖式弹窗必须能够关闭
+- 手机端文字和控件必须保持可读
+

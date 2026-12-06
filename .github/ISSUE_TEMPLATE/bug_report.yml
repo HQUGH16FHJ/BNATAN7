@@ -1,48 +1,49 @@
-name: Bug report
-description: Report a reproducible frontend or repository problem.
-title: "[Bug]: "
+name: 缺陷报告
+description: 报告可复现的前端或仓库问题。
+title: "[缺陷] "
 labels:
   - bug
 body:
   - type: markdown
     attributes:
       value: |
-        Do not include passwords, API keys, private user data, or security vulnerabilities in this form.
+        请勿在此表单中填写密码、API 密钥、私人用户数据或未修复的安全漏洞。
   - type: input
     id: page
     attributes:
-      label: Affected page
-      placeholder: index.html, landing.html, license.html...
+      label: 受影响页面
+      placeholder: index.html、landing.html、license.html……
     validations:
       required: true
   - type: textarea
     id: description
     attributes:
-      label: Problem
-      description: What happened, and what did you expect?
+      label: 问题说明
+      description: 实际发生了什么？你原本期望看到什么？
     validations:
       required: true
   - type: textarea
     id: steps
     attributes:
-      label: Steps to reproduce
+      label: 复现步骤
       placeholder: |
-        1. Open...
-        2. Click...
-        3. Observe...
+        1. 打开……
+        2. 点击……
+        3. 观察到……
     validations:
       required: true
   - type: input
     id: device
     attributes:
-      label: Device and browser
-      placeholder: iPhone 15, Safari, WeChat / Android Edge / Windows Chrome
+      label: 设备与浏览器
+      placeholder: iPhone 15 Safari、微信、Android Edge、Windows Chrome……
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Screenshots or console output
-      description: Remove personal or sensitive information before uploading.
+      label: 截图或控制台输出
+      description: 上传前请删除个人信息和敏感内容。
     validations:
       required: false
+

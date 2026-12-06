@@ -1,109 +1,111 @@
-# Changelog
+# 更新日志
 
-All notable project changes are documented here.
+本文记录项目的重要变更。
 
-## Unreleased
+## 未发布
 
-### Changed
+### 变更
 
-- Rebuilt the GitHub README as a technology-focused project control surface with system snapshot, architecture, capability matrix, repository map and quality gates
-- Added a BNATAN7 repository console to `developers.html`
-- Pointed every public GitHub entry to `HQUGH16FHJ/BNATAN7` instead of the GitHub homepage
-- Added categorized GitHub release notes and updated repository operations guidance
+- 将 GitHub README 重构为中文科技项目控制台，加入系统快照、架构图、能力矩阵、仓库结构和质量门禁
+- 在 `developers.html` 增加 BNATAN7 仓库控制台
+- 将全部公开 GitHub 入口从 GitHub 首页改为 `HQUGH16FHJ/BNATAN7`
+- 增加 GitHub Release 自动分类与仓库运维说明
+- 将贡献、治理、安全、隐私、部署、支持和路线图文档统一为中文
+- 增加自动拉取请求标签和文档反馈模板
 
 ## v4.0.7 - 2026-09-19
 
-### Added
+### 新增
 
-- Added the private Bantan Rights registry disclaimer across registration, lookup, status, and certificate surfaces
-- Added DNS TXT domain ownership verification for `bantan.online` and `llllkk.online`
-- Added dynamic SVG verification badges with dark, amber, light, and monochrome themes
-- Added the badge generator at `badge.html`
-- Added the GitHub-style release center at `releases.html`
-- Added machine-readable `license.json`, `changelog.json`, and `feed.xml`
-- Added rights dispute and removal issue template
-- Added automated site quality checks for JSON, JavaScript syntax, required files, and responsive metadata
+- 在登记、查询、状态和证书页面增加 Bantan Rights 私有登记免责声明
+- 为 `bantan.online` 和 `llllkk.online` 增加 DNS TXT 域名所有权验证
+- 增加支持深色、琥珀、浅色和单色主题的动态 SVG 验证徽章
+- 增加 `badge.html` 认证徽章生成器
+- 增加 `releases.html` 版本发布中心
+- 增加机器可读的 `license.json`、`changelog.json` 和 `feed.xml`
+- 增加权属异议与移除申请模板
+- 增加 JSON、JavaScript 语法、必要文件和响应式页面信息的自动质量检查
 
-### Changed
+### 变更
 
-- Renamed public wording from website verification to private website ownership declaration registration
-- Removed public embed-code exposure from the lookup result page
-- Bound official footer links to both registry code and domain
-- Added the verified badge to all site pages through the shared footer script
+- 将“网站认证”表述调整为“私有网站所有权声明登记”
+- 查询结果不再公开嵌入代码
+- 官方页脚同时绑定登记编号和域名
+- 通过共享页脚脚本将验证徽章添加到全站页面
 
 ## v4.0.6 - 2026-09-19
 
-### Added
+### 新增
 
-- Added a shared official domain network to `license.html` and `changelog.html`
-- Registered the official `www.bantan.online` alias, custom domain `bantan.eu.cc`, and Cloudflare Pages endpoint `5aea0b40.bnatan7.pages.dev`
-- Added one-click domain copying with keyboard-accessible controls on both archive pages
+- 在 `license.html` 和 `changelog.html` 增加统一官方域名网络
+- 登记 `www.bantan.online`、`bantan.eu.cc` 和 Cloudflare Pages 入口
+- 在归档页面增加一键复制域名按钮和键盘操作支持
 
-### Changed
+### 变更
 
-- Added the official domain list to `README.md`, root `LICENSE`, and `llms.txt`
-- Added the production credit and single-owner copyright note for the Liu Qishuo personal blog project
-- Added the Bantan Rights copyright center at `rights.bantan.online`
-- Updated the license page, changelog archive, release documentation, and served asset cache to `v4.0.6`
-- Kept `bantan.online` as the canonical SEO and social-preview address
+- 将官方域名列表同步到 `README.md`、根 `LICENSE` 和 `llms.txt`
+- 增加刘骐硕个人博客项目的生产署名和单一所有者版权说明
+- 上线 `rights.bantan.online` 数字版权中心
+- 将许可证页、更新日志、发布文档和资源缓存更新到 `v4.0.6`
+- 继续使用 `bantan.online` 作为 SEO 和社交分享规范地址
 
 ## v4.0.5 - 2026-09-19
 
-### Added
+### 新增
 
-- Added real production screenshots for the landing page, main application, archive pages, and mobile view
-- Added governance, maintainer, release, design system, and FAQ documentation
-- Added repository topics, social preview metadata, and a showcase-focused README
-- Added a formal GitHub Release with downloadable project packages
+- 增加入口页、主应用、归档页面和移动端真实截图
+- 增加治理、维护者、发布、设计系统和常见问题文档
+- 增加仓库 Topics、社交预览信息和展示型 README
+- 创建正式 GitHub Release 和项目下载包
 
-### Changed
+### 变更
 
-- Upgraded the service worker cache to `bantan-static-v4.0.5`
-- Reorganized README navigation around documentation, screenshots, deployment, and license
+- 将 Service Worker 缓存升级到 `bantan-static-v4.0.5`
+- 将 README 重组为文档、截图、部署和许可证导航
 
 ## v4.0.4 - 2026-09-19
 
-### Added
+### 新增
 
-- Added the Bantan Proprietary License to the repository
-- Added license details and AI indexing guidance to `llms.txt`
-- Added detailed project documentation
-- Added security, contribution, privacy, architecture, and deployment policies
+- 增加绊谈专有许可证
+- 在 `llms.txt` 中增加许可证和 AI 索引说明
+- 增加架构、部署、安全、贡献、隐私等详细文档
 
-### Fixed
+### 修复
 
-- Removed the obsolete mobile bottom navigation
-- Improved cache versioning for frontend updates
+- 删除过时的手机底部导航
+- 改进前端缓存版本控制
 
 ## v4.0.3 - 2026-09-19
 
-### Changed
+### 变更
 
-- Synchronized `license.html` with the repository license
-- Added GitHub license links to the website
+- 同步 `license.html` 与仓库许可证
+- 在网站中增加 GitHub 许可证链接
 
 ## v4.0.2 - 2026-09-19
 
-### Fixed
+### 修复
 
-- Prevented old mobile navigation from being restored by cached scripts
-- Added versioned frontend assets
+- 防止缓存脚本恢复旧版手机导航
+- 为前端资源增加版本号
 
 ## v4.0.1 - 2026-09-19
 
-### Fixed
+### 修复
 
-- Corrected the homepage tool counter from 73 to 786
-- Improved the index background fallback
+- 将首页工具计数从 73 修正为 786
+- 改进 `index` 背景回退
 
 ## v4.0.0 - 2026-09-17
 
-### Added
+### 新增
 
-- Universal site search
-- Advanced site navigation slider
-- Archive console and reading progress
-- Profile Center 2.0 and avatar studio
-- Mascot state images
-- Motion and interaction enhancement layers
-- Responsive hardening for desktop, tablet, and mobile
+- 全站搜索
+- 高级站点导航滑轨
+- 归档控制台和阅读进度
+- 用户中心 2.0 与头像工坊
+- 小绊谈状态形象
+- 动效和交互增强层
+- 桌面、平板和手机响应式加固
+

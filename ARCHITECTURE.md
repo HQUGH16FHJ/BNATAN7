@@ -1,62 +1,61 @@
-# Architecture
+# 系统架构
 
-## Overview
+## 总览
 
-绊谈 · 万能枢纽 is a static-first web application with an optional hosted backend boundary for authentication, VIP, AI proxy, and user data.
+绊谈 · 万能枢纽采用静态优先的 Web 架构。登录、VIP、AI 代理和用户数据通过独立后端边界处理，前端本身保持无框架依赖，可直接作为静态文件部署。
 
-The frontend is intentionally framework-free so that pages remain deployable as static files.
+## 前端分层
 
-## Frontend Layers
-
-| Layer | Responsibility |
+| 层级 | 职责 |
 |---|---|
-| Page shell | `index.html`, `landing.html`, `about.html`, `changelog.html`, `license.html`, `404.html` |
-| Core experience | `experience-v4.js` and `experience-v4.css` |
-| Motion and visual effects | `reactbits-v4.*`, `uiverse-v4.*`, `advanced-motion-v4.*` |
-| Interaction details | `ui-interactions-v4.*` |
-| Profile system | `profile-center.*` |
-| Mascot states | `mascot-state.*` |
-| Legacy tools | `legacy-tools.js` |
-| Archive pages | `archive-v5.*` |
-| Confirmation UI | `confirm-dialog.*` |
+| 页面骨架 | `index.html`、`landing.html`、`about.html`、`changelog.html`、`license.html`、`404.html` |
+| 核心体验 | `experience-v4.js` 与 `experience-v4.css` |
+| 动效与视觉 | `reactbits-v4.*`、`uiverse-v4.*`、`advanced-motion-v4.*` |
+| 交互细节 | `ui-interactions-v4.*` |
+| 用户中心 | `profile-center.*` |
+| 小绊谈状态 | `mascot-state.*` |
+| 经典工具 | `legacy-tools.js` |
+| 归档页面 | `archive-v5.*` |
+| 确认弹窗 | `confirm-dialog.*` |
 
-## Runtime Boundaries
+## 运行边界
 
-The frontend may depend on backend services for:
+前端可能依赖后端处理：
 
-- Registration and login
-- User profile and VIP status
-- AI proxy requests
-- Announcements and usage records
-- Cloud content synchronization
+- 注册与登录
+- 用户资料与 VIP 状态
+- AI 代理请求
+- 公告与使用记录
+- 云端内容同步
 
-Those services are separate from the static visual implementation. Frontend changes must not silently alter their contracts.
+这些服务与静态视觉实现相互独立。前端改动不得静默改变接口契约。
 
-## Content Flow
+## 内容流程
 
-1. The browser loads a static HTML page.
-2. Shared CSS and JavaScript enhance navigation, search, motion, and responsive behavior.
-3. Authenticated pages may request backend APIs.
-4. Local preferences are stored in browser storage.
-5. External tools open in a new tab and keep users on the original page context.
+1. 浏览器加载静态 HTML 页面。
+2. 公共 CSS 与 JavaScript 增强导航、搜索、动效和响应式行为。
+3. 需要登录的页面可请求后端 API。
+4. 本地偏好保存在浏览器存储中。
+5. 外部工具在新标签页打开，不破坏原页面状态。
 
-## Caching
+## 缓存策略
 
-`sw.js` defines the PWA cache. When changing JavaScript or CSS:
+`sw.js` 定义 PWA 缓存。修改 JavaScript 或 CSS 时：
 
-1. Update the installed asset names or query version.
-2. Increase `CACHE_NAME`.
-3. Verify that old cached scripts are removed.
-4. Test in a private window and mobile browsers.
+1. 更新资源文件名或查询版本号。
+2. 增加 `CACHE_NAME`。
+3. 确认旧缓存脚本会被清理。
+4. 在无痕窗口和手机浏览器中测试。
 
-## Security Boundary
+## 安全边界
 
-Never place secrets in:
+禁止把密钥放入：
 
 - HTML
 - CSS
-- Client JavaScript
-- Service Worker files
-- Git history
+- 客户端 JavaScript
+- Service Worker
+- Git 历史
 
-API credentials must stay on the server side.
+API 凭证必须保存在服务端。
+

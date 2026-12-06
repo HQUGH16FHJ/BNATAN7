@@ -1,34 +1,35 @@
-# Roadmap
+# 项目路线图
 
-## Completed
+## 已完成
 
-- [x] Responsive frontend
-- [x] 786 tool entries
-- [x] Universal search
-- [x] AI assistant
-- [x] Profile Center 2.0
-- [x] Dynamic index background
-- [x] Archive pages
-- [x] PWA cache support
-- [x] Repository license and documentation
+- [x] 响应式前端
+- [x] 786 个工具入口
+- [x] 全局搜索
+- [x] AI 小绊谈
+- [x] 用户中心 2.0
+- [x] 动态首页背景
+- [x] 归档页面
+- [x] PWA 缓存
+- [x] 仓库许可证和项目文档
 
-## Next
+## 下一步
 
-- [ ] Favorites and pinned tools
-- [ ] Recently used tools
-- [ ] Offline center page
-- [ ] Install-to-home-screen guidance
-- [ ] Page-level social preview images
-- [ ] Accessibility audit and keyboard navigation pass
-- [ ] Automated link validation
-- [ ] GitHub Pages deployment verification
+- [ ] 收藏与置顶工具
+- [ ] 最近使用记录
+- [ ] 离线中心页
+- [ ] 添加到主屏引导
+- [ ] 页面级社交分享图
+- [ ] 无障碍审查与键盘导航复查
+- [ ] 自动链接检查
+- [ ] GitHub Pages 部署验证
 
-## Under Consideration
+## 考虑中
 
-- [ ] Chinese and English interface
-- [ ] User-selectable frontend themes
-- [ ] Shareable profile cards
-- [ ] Performance budget and Lighthouse report
-- [ ] More detailed archive filters
+- [ ] 中英文界面切换
+- [ ] 用户可选前端主题
+- [ ] 可分享的个人资料卡
+- [ ] 性能预算与 Lighthouse 报告
+- [ ] 更详细的归档筛选
 
-Backend, VIP, registration, API, KV, and user-data behavior remain outside roadmap changes unless explicitly scheduled.
+除非明确排期，后台、VIP、注册登录、API、KV 和用户数据行为不在路线图改动范围内。
+

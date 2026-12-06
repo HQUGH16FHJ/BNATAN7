@@ -1,20 +1,20 @@
-# Deployment
+# 部署说明
 
-## Static Deployment
+## 静态部署
 
-The frontend can be deployed to any static host, including GitHub Pages, Cloudflare Pages, Netlify, Vercel, or a traditional web server.
+前端可部署到任何静态托管平台，包括 GitHub Pages、Cloudflare Pages、Netlify、Vercel 或传统 Web 服务器。
 
-The complete frontend is currently delivered as:
+当前完整前端由 GitHub Release 提供：
 
 ```text
-BNATAN7-v4.0.5-frontend-only.zip
+bantan-online-v4.0.7.zip
 ```
 
-No build command is required for the static files.
+静态文件不需要额外构建命令。
 
-## Required Files
+## 必要文件
 
-Ensure these files are deployed together:
+部署时请确保以下文件同时存在：
 
 ```text
 index.html
@@ -31,48 +31,47 @@ llms.txt
 LICENSE
 ```
 
-Also deploy the matching CSS, JavaScript, SVG, PNG, ICO, and JSON assets from the same release.
+同时部署同一版本对应的 CSS、JavaScript、SVG、PNG、ICO 和 JSON 资源。
 
-## Cache Versioning
+## 缓存版本
 
-Before deployment, confirm:
+部署前确认：
 
-- `sw.js` uses the latest `CACHE_NAME`
-- Versioned script and stylesheet URLs match the release
-- The old Service Worker does not return stale mobile navigation or UI
-- WeChat and Android Edge are tested after deployment
+- `sw.js` 使用最新 `CACHE_NAME`
+- 带版本号的脚本和样式地址与当前发布一致
+- 旧 Service Worker 不会返回过期手机导航或界面
+- 部署后测试微信和 Android Edge
 
 ## GitHub Pages
 
-The included workflow can deploy the static repository to GitHub Pages.
+仓库内置 GitHub Pages 部署工作流。启用前：
 
-Before relying on it:
+1. 打开仓库 Settings。
+2. 选择 Pages。
+3. 将部署来源设为 GitHub Actions。
+4. 运行 Pages 工作流。
+5. 验证发布地址和自定义域名。
 
-1. Open repository Settings.
-2. Select Pages.
-3. Set the source to GitHub Actions.
-4. Run the deployment workflow.
-5. Verify the published URL and custom domain.
+## Cloudflare Pages
 
-## Cloudflare
+通过 Cloudflare 部署时：
 
-When deploying through Cloudflare:
+- 保持相对资源路径
+- 替换 `sw.js` 后清理缓存
+- 将 Worker 与前端部署边界分开
+- 不要在前端文件中暴露 `ADMIN_TOKEN`、API 密钥或 KV 凭证
 
-- Preserve relative asset paths
-- Purge cache after replacing `sw.js`
-- Keep the Worker and frontend deployment boundaries separate
-- Never expose `ADMIN_TOKEN`, API keys, or KV credentials in frontend files
+## 发布检查
 
-## Release Checklist
+- [ ] 桌面端已检查
+- [ ] 平板端已检查
+- [ ] iPhone 已检查
+- [ ] Android Edge 已检查
+- [ ] 微信内置浏览器已检查
+- [ ] 没有横向溢出
+- [ ] 没有意外控制台错误
+- [ ] 登录和路由行为不变
+- [ ] PWA 缓存已刷新
+- [ ] `llms.txt` 和 `LICENSE` 可访问
+- [ ] 保留可回滚版本
 
-- [ ] Desktop checked
-- [ ] Tablet checked
-- [ ] iPhone checked
-- [ ] Android Edge checked
-- [ ] WeChat checked
-- [ ] No horizontal overflow
-- [ ] No unintended console errors
-- [ ] Login and routing unchanged
-- [ ] PWA cache refreshed
-- [ ] `llms.txt` and `LICENSE` accessible
-- [ ] Rollback package retained

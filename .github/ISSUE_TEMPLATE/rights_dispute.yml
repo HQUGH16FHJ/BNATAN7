@@ -1,6 +1,6 @@
-name: Rights dispute or removal request
-description: Report a rights dispute, inaccurate registry entry, impersonation, or removal request.
-title: "[Rights]: "
+name: 权属异议或移除申请
+description: 报告权属争议、错误登记、冒用或移除申请。
+title: "[权属] "
 labels:
   - rights
   - review
@@ -8,60 +8,55 @@ body:
   - type: markdown
     attributes:
       value: |
-        Bantan Rights is a private registry maintained by Bantan. It is not a government agency, government certification body, or national copyright registration platform. Submitted records are self-declared and are not substantively verified by the registry.
+        Bantan Rights 是由绊谈维护的私有登记系统，不是政府机构、政府认证机构或国家版权登记平台。提交记录属于自行声明，登记系统不会进行实质审查。
 
-        Do not include passwords, identity documents, private phone numbers, or other sensitive personal data.
-
+        请勿填写密码、身份证件、私人手机号或其他敏感个人信息。
   - type: input
     id: site_code
     attributes:
-      label: Registry code or domain
-      description: For example, BNT-SITE-2026-001 or bantan.online.
+      label: 登记编号或域名
+      description: 例如 BNT-SITE-2026-001 或 bantan.online。
       placeholder: BNT-SITE-2026-001 / example.com
     validations:
       required: true
-
   - type: dropdown
     id: request_type
     attributes:
-      label: Request type
+      label: 申请类型
       options:
-        - Remove an inaccurate registry record
-        - Correct ownership or production credit
-        - Report impersonation or misuse
-        - Submit an ownership or copyright dispute
-        - Other registry issue
+        - 删除错误登记记录
+        - 更正所有权或生产署名
+        - 报告冒用或滥用
+        - 提交权属或版权争议
+        - 其他登记问题
     validations:
       required: true
-
   - type: textarea
     id: reason
     attributes:
-      label: Reason and requested action
-      description: Explain the issue and what action you are requesting.
+      label: 原因与期望处理方式
+      description: 说明问题，并明确你希望采取的处理方式。
     validations:
       required: true
-
   - type: textarea
     id: evidence
     attributes:
-      label: Supporting evidence
-      description: Provide public links, timestamps, repository history, DNS records, or other evidence. Do not upload private identity documents.
+      label: 支持证据
+      description: 可提供公开链接、时间戳、仓库历史、DNS 记录等证据。不要上传私人身份证件。
     validations:
       required: false
-
   - type: input
     id: contact
     attributes:
-      label: Contact email
-      description: Used only to follow up on this dispute.
+      label: 联系邮箱
+      description: 仅用于跟进本次权属申请。
     validations:
       required: true
-
   - type: checkboxes
     id: declaration
     attributes:
-      label: Declaration
+      label: 声明
       options:
-        - label: I understand that Bantan Rights is a private registry and does not provide government or judicial certification.
+        - label: 我理解 Bantan Rights 是私有登记系统，不提供政府或司法认证。
           required: true
+

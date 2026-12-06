@@ -1,14 +1,15 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Security and privacy report
+  - name: 私下报告安全与隐私问题
     url: https://github.com/HQUGH16FHJ/BNATAN7/security/policy
-    about: Report vulnerabilities or sensitive data exposure privately.
-  - name: Project documentation
+    about: 请私下报告安全漏洞或敏感数据暴露。
+  - name: 阅读项目文档
     url: https://github.com/HQUGH16FHJ/BNATAN7#readme
-    about: Read setup, deployment, architecture, and usage documentation.
-  - name: Rights registry and verification
+    about: 查看安装、部署、架构、使用说明和发布信息。
+  - name: 版权登记与官网编号查询
     url: https://rights.bantan.online/site
-    about: Check the private Bantan Rights registry disclaimer and lookup an official code.
-  - name: Rights dispute or removal
+    about: 查询 Bantan Rights 私有登记说明与官网编号。
+  - name: 提交权属异议或移除申请
     url: https://github.com/HQUGH16FHJ/BNATAN7/issues/new?template=rights_dispute.yml
-    about: Report an inaccurate entry, impersonation, ownership dispute, or removal request.
+    about: 报告错误记录、冒用、权属争议或移除申请。
+

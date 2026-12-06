@@ -1,52 +1,51 @@
-# Security Policy
+# 安全政策
 
-## Supported Versions
+## 支持范围
 
-| Version | Supported |
+| 版本 | 是否支持 |
 |---|---|
-| v4.0.x | Yes |
-| v3.x and older | No |
+| v4.0.x | 是 |
+| v3.x 及更早版本 | 否 |
 
-## Reporting a Vulnerability
+## 报告漏洞
 
-Please do not disclose security vulnerabilities in a public issue.
+请不要在公开 Issue 中披露安全漏洞。
 
-Send a private report to:
+请私下发送报告到：
 
-- Email: g125668039@163.com
-- GitHub: [@HQUGH16FHJ](https://github.com/HQUGH16FHJ)
+- 邮箱：`g125668039@163.com`
+- GitHub：[@HQUGH16FHJ](https://github.com/HQUGH16FHJ)
 
-Include:
+报告请尽量包含：
 
-- A clear description of the issue
-- Steps to reproduce
-- Affected page, file, or endpoint
-- Browser and device information
-- Potential impact
-- Screenshots or proof of concept when safe to share
+- 问题说明
+- 复现步骤
+- 受影响页面、文件或接口
+- 浏览器与设备信息
+- 潜在影响
+- 可安全分享时的截图或验证代码
 
-## Sensitive Information
+## 敏感信息
 
-Never submit passwords, access tokens, API keys, private user data, payment data, or production environment secrets in an issue, pull request, screenshot, or commit.
+不要在 Issue、拉取请求、截图或提交中放入密码、访问令牌、API 密钥、私人用户数据、支付数据或生产环境密钥。
 
-If a secret was exposed:
+如果密钥已经泄露：
 
-1. Revoke or rotate it immediately.
-2. Remove it from the current revision.
-3. Review deployment logs and connected services.
-4. Report the incident privately.
+1. 立即吊销或轮换。
+2. 从当前版本中移除。
+3. 检查部署日志和相关服务。
+4. 私下报告事件。
 
-## Scope
+## 重点关注
 
-Security reports are especially welcome for:
+- 身份认证与会话处理
+- 用户数据暴露
+- 跨站脚本
+- 不安全 HTML 或脚本注入
+- 访问控制缺陷
+- 前端文件中的敏感信息
+- Service Worker 缓存投毒
+- 恶意第三方链接
 
-- Authentication or session handling
-- User data exposure
-- Cross-site scripting
-- Unsafe HTML or script injection
-- Broken access control
-- Sensitive information in frontend files
-- Service Worker cache poisoning
-- Malicious third-party links
+目标是在 7 天内完成首次确认。解决时间取决于严重程度和可复现性。
 
-The response target is an initial acknowledgement within 7 days. Resolution time depends on severity and reproducibility.
